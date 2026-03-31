@@ -1,0 +1,4 @@
+display_name: Claude Task
+short_description: Delegate tasks to Claude Code for autonomous execution
+brand_color: "#D97757"
+default_prompt: Delegate this task to Claude

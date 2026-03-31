@@ -1,0 +1,4 @@
+display_name: Claude Review
+short_description: Review code changes with Claude Code
+brand_color: "#D97757"
+default_prompt: Review my recent changes with Claude

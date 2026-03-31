@@ -1,0 +1,27 @@
+{
+  "name": "claude-code",
+  "version": "1.0.0",
+  "description": "Use Claude Code from Codex to review code or delegate tasks.",
+  "author": {
+    "name": "Community",
+    "url": "https://github.com/codex-plugin-claude"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["claude", "anthropic", "code-review", "delegation", "ai-agent"],
+  "skills": "./skills/",
+  "hooks": "./hooks.json",
+  "interface": {
+    "displayName": "Claude Code",
+    "shortDescription": "Delegate tasks and reviews to Claude Code (Anthropic)",
+    "longDescription": "A Codex plugin that lets you delegate code reviews, adversarial security reviews, and full tasks to Claude Code. The reverse of codex-plugin-cc.",
+    "developerName": "Community",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "brandColor": "#D97757",
+    "defaultPrompt": [
+      "Review my recent changes with Claude",
+      "Delegate this task to Claude",
+      "Run an adversarial review with Claude"
+    ]
+  }
+}

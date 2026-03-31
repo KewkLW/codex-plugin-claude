@@ -1,0 +1,20 @@
+{
+  "hooks": [
+    {
+      "event": "SessionStart",
+      "command": "node \"$PLUGIN_DIR/scripts/session-lifecycle-hook.mjs\" session-start",
+      "description": "Initialize Claude companion state for this session"
+    },
+    {
+      "event": "SessionEnd",
+      "command": "node \"$PLUGIN_DIR/scripts/session-lifecycle-hook.mjs\" session-end",
+      "description": "Clean up background Claude tasks on session end"
+    },
+    {
+      "event": "Stop",
+      "command": "node \"$PLUGIN_DIR/scripts/stop-review-gate-hook.mjs\"",
+      "description": "Optional: Claude reviews Codex work before session stops",
+      "enabled": false
+    }
+  ]
+}

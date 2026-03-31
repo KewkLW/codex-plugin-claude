@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Adversarial Review Output",
+  "type": "object",
+  "required": ["verdict", "risk_level", "findings"],
+  "properties": {
+    "verdict": {
+      "type": "string",
+      "enum": ["PASS", "FAIL", "NEEDS_INVESTIGATION"]
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"]
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "severity", "confidence", "category", "title", "description"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^F\\d{3}$" },
+          "severity": {
+            "type": "string",
+            "enum": ["critical", "high", "medium", "low", "info"]
+          },
+          "confidence": {
+            "type": "string",
+            "enum": ["high", "medium", "low"]
+          },
+          "category": { "type": "string" },
+          "title": { "type": "string", "maxLength": 120 },
+          "description": { "type": "string" },
+          "location": { "type": "string" },
+          "recommendation": { "type": "string" },
+          "cwe": { "type": "string", "pattern": "^CWE-\\d+$" }
+        }
+      }
+    },
+    "attack_surface_summary": { "type": "string" },
+    "next_steps": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

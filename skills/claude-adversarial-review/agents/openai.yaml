@@ -1,0 +1,4 @@
+display_name: Claude Adversarial Review
+short_description: Security-focused adversarial code review with Claude Code
+brand_color: "#D97757"
+default_prompt: Run an adversarial security review with Claude
